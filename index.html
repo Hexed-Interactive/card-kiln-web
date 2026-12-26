@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Card Kiln</title>
+<meta name="description" content="A 3D facelift for your favourite rules engine: Magic: The Gathering on a 3D table, run by Forge.">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="preload" href="fonts/Piazzolla-ExtraBold.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top"><img src="img/logo.png" width="34" height="34" alt="">Card Kiln</a>
+    <nav><ul>
+      <li><a href="#graphics">Graphics</a></li>
+      <li><a href="#props">Props</a></li>
+      <li><a href="#decks">Decks</a></li>
+      <li><a href="#customization">Customization</a></li>
+      <li><a href="#formats">Formats</a></li>
+      <li><a href="#classics">Classics</a></li>
+      <li><a href="#roadmap">Roadmap</a></li>
+      <!-- TODO: bring back once there is a real download: <li><a class="nav-dl" href="#download">Download</a></li> -->
+    </ul></nav>
+    <div class="socials"><a class="social" href="https://discord.gg/VZrHAt49Jk" rel="noopener" aria-label="Discord" title="Discord"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M20.317 4.3698a19.7913 19.7913 0 00-4.8851-1.5152.0741.0741 0 00-.0785.0371c-.211.3753-.4447.8648-.6083 1.2495-1.8447-.2762-3.68-.2762-5.4868 0-.1636-.3933-.4058-.8742-.6177-1.2495a.077.077 0 00-.0785-.037 19.7363 19.7363 0 00-4.8852 1.515.0699.0699 0 00-.0321.0277C.5334 9.0458-.319 13.5799.0992 18.0578a.0824.0824 0 00.0312.0561c2.0528 1.5076 4.0413 2.4228 5.9929 3.0294a.0777.0777 0 00.0842-.0276c.4616-.6304.8731-1.2952 1.226-1.9942a.076.076 0 00-.0416-.1057c-.6528-.2476-1.2743-.5495-1.8722-.8923a.077.077 0 01-.0076-.1277c.1258-.0943.2517-.1923.3718-.2914a.0743.0743 0 01.0776-.0105c3.9278 1.7933 8.18 1.7933 12.0614 0a.0739.0739 0 01.0785.0095c.1202.099.246.1981.3728.2924a.077.077 0 01-.0066.1276 12.2986 12.2986 0 01-1.873.8914.0766.0766 0 00-.0407.1067c.3604.698.7719 1.3628 1.225 1.9932a.076.076 0 00.0842.0286c1.961-.6067 3.9495-1.5219 6.0023-3.0294a.077.077 0 00.0313-.0552c.5004-5.177-.8382-9.6739-3.5485-13.6604a.061.061 0 00-.0312-.0286zM8.02 15.3312c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9555-2.4189 2.157-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.9555 2.4189-2.1569 2.4189zm7.9748 0c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9554-2.4189 2.1569-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.946 2.4189-2.1568 2.4189Z"/></svg></a><a class="social" href="https://github.com/Hexed-Interactive/card-kiln" rel="noopener" aria-label="GitHub" title="GitHub"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></a></div>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <img class="hero-art" src="img/hero.jpg" alt="">
+    <div class="hero-in wrap">
+      <img class="hero-logo" src="img/logo.png" width="517" height="512" alt="">
+      <h1>Card Kiln</h1>
+      <p class="lede">A 3D facelift for your favourite rules engine</p>
+      <p class="actions"><!-- TODO: bring back once there is a real download: <a class="btn" href="#download">Download</a> --><a class="btn icon" href="https://discord.gg/VZrHAt49Jk" rel="noopener"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M20.317 4.3698a19.7913 19.7913 0 00-4.8851-1.5152.0741.0741 0 00-.0785.0371c-.211.3753-.4447.8648-.6083 1.2495-1.8447-.2762-3.68-.2762-5.4868 0-.1636-.3933-.4058-.8742-.6177-1.2495a.077.077 0 00-.0785-.037 19.7363 19.7363 0 00-4.8852 1.515.0699.0699 0 00-.0321.0277C.5334 9.0458-.319 13.5799.0992 18.0578a.0824.0824 0 00.0312.0561c2.0528 1.5076 4.0413 2.4228 5.9929 3.0294a.0777.0777 0 00.0842-.0276c.4616-.6304.8731-1.2952 1.226-1.9942a.076.076 0 00-.0416-.1057c-.6528-.2476-1.2743-.5495-1.8722-.8923a.077.077 0 01-.0076-.1277c.1258-.0943.2517-.1923.3718-.2914a.0743.0743 0 01.0776-.0105c3.9278 1.7933 8.18 1.7933 12.0614 0a.0739.0739 0 01.0785.0095c.1202.099.246.1981.3728.2924a.077.077 0 01-.0066.1276 12.2986 12.2986 0 01-1.873.8914.0766.0766 0 00-.0407.1067c.3604.698.7719 1.3628 1.225 1.9932a.076.076 0 00.0842.0286c1.961-.6067 3.9495-1.5219 6.0023-3.0294a.077.077 0 00.0313-.0552c.5004-5.177-.8382-9.6739-3.5485-13.6604a.061.061 0 00-.0312-.0286zM8.02 15.3312c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9555-2.4189 2.157-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.9555 2.4189-2.1569 2.4189zm7.9748 0c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9554-2.4189 2.1569-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.946 2.4189-2.1568 2.4189Z"/></svg>Discord</a><a class="btn ghost" href="#pitch">Features</a></p>
+    </div>
+  </section>
+
+  <section id="pitch" class="wrap">
+    <h2>A 3D table that enforces the rules</h2>
+    <div class="split fill">
+      <button type="button" class="shot" data-full="img/renders/tavern-game.jpg" data-cap="A Commander game of four in the tavern."><img src="img/renders/tavern-game-thumb.jpg" width="960" height="540" alt="A Commander game of four in the tavern."></button>
+      <div>
+        <dl class="facts">
+          <div><dt>Rules</dt><dd>Forge's rules engine runs every game. The stack, priority, triggers and combat are all handled.</dd></div>
+          <div><dt>Cards</dt><dd>Over 33,000: every card Forge knows, all there from the first launch.</dd></div>
+          <div><dt>Opponents</dt><dd>Bots at six skill levels: one opponent, or a full Commander pod. Online play is next on the roadmap.</dd></div>
+          <div><dt>Saves</dt><dd>A game can be saved and continued later.</dd></div>
+          <div><dt>Privacy</dt><dd>No account, no ads, no tracking. Decks and saves stay on your computer.</dd></div>
+          <div><dt>Licence</dt><dd>Free software under the GNU GPL version 3, like Forge.</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <section id="graphics" class="band">
+    <div class="wrap">
+      <h2>Graphics</h2>
+      <dl class="facts row">
+        <div><dt>Rooms</dt><dd>27 rooms in three groups: 8 realistic, 4 stylized and 15 story rooms.</dd></div>
+        <div><dt>Story rooms</dt><dd>15 rooms, one for each of the game's characters, each with its own table and chairs.</dd></div>
+        <div><dt>Tables</dt><dd>Cherry, folding, kitchen, glass and stone, each round, square or long and with chairs to match. The long ones seat up to eight.</dd></div>
+      </dl>
+      <h3 class="sub">Stylized and realistic rooms</h3>
+      <div class="mosaic">
+        <button type="button" class="big" data-full="img/renders/tavern.jpg" data-cap="Tavern."><img src="img/renders/tavern-thumb.jpg" width="960" height="540" loading="lazy" alt="The tavern."><span>Tavern</span></button>
+        <button type="button" data-full="img/renders/library.jpg" data-cap="Library."><img src="img/renders/library-thumb.jpg" width="960" height="540" loading="lazy" alt="The library."><span>Library</span></button>
+        <button type="button" data-full="img/renders/forest.jpg" data-cap="Forest."><img src="img/renders/forest-thumb.jpg" width="960" height="540" loading="lazy" alt="The forest."><span>Forest</span></button>
+        <button type="button" data-full="img/renders/dungeon.jpg" data-cap="Dungeon."><img src="img/renders/dungeon-thumb.jpg" width="960" height="540" loading="lazy" alt="The dungeon."><span>Dungeon</span></button>
+        <button type="button" data-full="img/renders/realistic-gazebo.jpg" data-cap="Autumn gazebo."><img src="img/renders/realistic-gazebo-thumb.jpg" width="960" height="540" loading="lazy" alt="The autumn gazebo."><span>Autumn gazebo</span></button>
+        <button type="button" data-full="img/renders/realistic-lebombo.jpg" data-cap="Sunny flat."><img src="img/renders/realistic-lebombo-thumb.jpg" width="960" height="540" loading="lazy" alt="The sunny flat."><span>Sunny flat</span></button>
+      </div>
+      <h3 class="sub">Story rooms</h3>
+      <div class="mosaic">
+        <button type="button" class="big" data-full="img/renders/story-akane.jpg" data-cap="Akane's shrine."><img src="img/renders/story-akane-thumb.jpg" width="960" height="540" loading="lazy" alt="Akane's shrine, with a game on its table."><span>Akane's shrine</span></button>
+        <button type="button" data-full="img/renders/story-thalassa.jpg" data-cap="Thalassa's sunken court."><img src="img/renders/story-thalassa-thumb.jpg" width="960" height="540" loading="lazy" alt="Thalassa's sunken court, with a game on its table."><span>Thalassa's sunken court</span></button>
+        <button type="button" data-full="img/renders/story-nyxelle.jpg" data-cap="Nyxelle's night garden."><img src="img/renders/story-nyxelle-thumb.jpg" width="960" height="540" loading="lazy" alt="Nyxelle's night garden, with a game on its table."><span>Nyxelle's night garden</span></button>
+        <button type="button" data-full="img/renders/story-rikka.jpg" data-cap="Rikka's workshop."><img src="img/renders/story-rikka-thumb.jpg" width="960" height="540" loading="lazy" alt="Rikka's workshop, with a game on its table."><span>Rikka's workshop</span></button>
+        <button type="button" data-full="img/renders/story-sylvan.jpg" data-cap="Sylvan's grove."><img src="img/renders/story-sylvan-thumb.jpg" width="960" height="540" loading="lazy" alt="Sylvan's grove, with a game on its table."><span>Sylvan's grove</span></button>
+        <button type="button" data-full="img/renders/story-uriel.jpg" data-cap="Uriel's terrace."><img src="img/renders/story-uriel-thumb.jpg" width="960" height="540" loading="lazy" alt="Uriel's terrace, with a game on its table."><span>Uriel's terrace</span></button>
+      </div>
+    </div>
+  </section>
+
+  <section id="props" class="wrap">
+    <h2>Props</h2>
+    <div class="tiles three">
+      <figure class="tile">
+        <button type="button" class="shot" data-full="img/renders/packs.jpg" data-cap="A booster box open on the table, a pack torn open beside it."><img src="img/renders/packs-thumb.jpg" width="960" height="540" loading="lazy" alt="A booster box open on the table, a pack torn open beside it."></button>
+        <figcaption><h3>Booster boxes</h3><p>Draft and Sealed open a booster box on the table. Picks are made from the cards laid out there.</p></figcaption>
+      </figure>
+      <figure class="tile">
+        <button type="button" class="shot" data-full="img/renders/pack-rip.jpg" data-cap="A booster pack torn open, foil flecks flying from the tear."><img src="img/renders/pack-rip-thumb.jpg" width="960" height="540" loading="lazy" alt="A booster pack torn open, foil flecks flying from the tear."></button>
+        <figcaption><h3>Booster packs</h3><p>You tear every pack open yourself.</p></figcaption>
+      </figure>
+      <figure class="tile">
+        <button type="button" class="shot" data-full="img/renders/slot-machine.jpg" data-cap="The slot machine of Chaos Draft."><img src="img/renders/slot-machine-thumb.jpg" width="960" height="540" loading="lazy" alt="The slot machine of Chaos Draft."></button>
+        <figcaption><h3>Slot machine</h3><p>In Chaos Draft, a slot machine picks the set of each pack.</p></figcaption>
+      </figure>
+    </div>
+    <div class="more">
+      <h3>Also on the table</h3>
+      <div class="tiles three small">
+        <figure class="tile">
+          <button type="button" class="shot" data-full="img/renders/life-dice.jpg" data-cap="Three green d20s showing 20, 20 and 3."><img src="img/renders/life-dice-thumb.jpg" width="960" height="540" loading="lazy" alt="Three green d20s showing 20, 20 and 3."></button>
+          <figcaption><h3>Life dice</h3><p>Life totals as d20s beside each playmat.</p></figcaption>
+        </figure>
+        <figure class="tile">
+          <button type="button" class="shot" data-full="img/renders/counter-dice.jpg" data-cap="A +2/+2 counter die on Ghalta and a loyalty die on Karn."><img src="img/renders/counter-dice-thumb.jpg" width="960" height="540" loading="lazy" alt="A +2/+2 counter die on Ghalta and a loyalty die on Karn."></button>
+          <figcaption><h3>Counters on cards</h3><p>Counters as dice on the cards: +1/+1 on a white die, loyalty in pips.</p></figcaption>
+        </figure>
+        <figure class="tile">
+          <button type="button" class="shot" data-full="img/renders/coin-planar-die.jpg" data-cap="A coin and the planar die on the felt."><img src="img/renders/coin-planar-die-thumb.jpg" width="960" height="540" loading="lazy" alt="A coin and the planar die on the felt."></button>
+          <figcaption><h3>Coin and planar die</h3><p>Thrown on the table when Forge flips a coin or rolls the planar die.</p></figcaption>
+        </figure>
+        <figure class="tile">
+          <button type="button" class="shot" data-full="img/renders/monarch.jpg" data-cap="The monarch's crown on its cushion."><img src="img/renders/monarch-thumb.jpg" width="960" height="540" loading="lazy" alt="The monarch's crown on its cushion."></button>
+          <figcaption><h3>Monarch</h3><p>A jewelled crown on a velvet cushion, beside the monarch.</p></figcaption>
+        </figure>
+        <figure class="tile">
+          <button type="button" class="shot" data-full="img/renders/initiative.jpg" data-cap="The initiative's banner on its stand."><img src="img/renders/initiative-thumb.jpg" width="960" height="540" loading="lazy" alt="The initiative's banner on its stand."></button>
+          <figcaption><h3>Initiative</h3><p>A stitched banner beside the player who has the initiative.</p></figcaption>
+        </figure>
+        <figure class="tile">
+          <button type="button" class="shot" data-full="img/renders/day-night.jpg" data-cap="The day/night medallion, day side up."><img src="img/renders/day-night-thumb.jpg" width="960" height="540" loading="lazy" alt="The day/night medallion, day side up."></button>
+          <figcaption><h3>Day and night</h3><p>An enamel medallion with a sun on one side and a moon on the other.</p></figcaption>
+        </figure>
+        <figure class="tile">
+          <button type="button" class="shot" data-full="img/renders/player-counters.jpg" data-cap="Poison flasks, energy crystals and an experience star."><img src="img/renders/player-counters-thumb.jpg" width="960" height="540" loading="lazy" alt="Poison flasks, energy crystals and an experience star."></button>
+          <figcaption><h3>Player counters</h3><p>Poison in a corked vial, energy as quartz crystals and experience as a gold star.</p></figcaption>
+        </figure>
+        <figure class="tile">
+          <button type="button" class="shot" data-full="img/renders/commander-case.jpg" data-cap="A commander standing in its clear case."><img src="img/renders/commander-case-thumb.jpg" width="960" height="540" loading="lazy" alt="A commander standing in its clear case."></button>
+          <figcaption><h3>Commander case</h3><p>A commander can stand in a clear case.</p></figcaption>
+        </figure>
+        <figure class="tile">
+          <button type="button" class="shot" data-full="img/renders/whiteboard.jpg" data-cap="The whiteboard beyond the table, with each player's life and the turn."><img src="img/renders/whiteboard-thumb.jpg" width="960" height="540" loading="lazy" alt="The whiteboard beyond the table, with each player's life and the turn."></button>
+          <figcaption><h3>Whiteboard</h3><p>Life totals and the turn, or a tournament's bracket.</p></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="decks" class="band">
+    <div class="wrap">
+      <h2>Deck building and collecting</h2>
+      <div class="split">
+        <button type="button" class="shot ui-shot" data-full="img/shots/decks-shelf.jpg" data-cap="Decks: the precons on their shelf."><img src="img/shots/decks-shelf-thumb.jpg" width="960" height="540" loading="lazy" alt="The Decks page, with the precons on their shelf."></button>
+        <dl class="facts">
+          <div><dt>Precons</dt><dd>Over 1,300 official and community decks, filtered by format, colour, bracket and origin.</dd></div>
+          <div><dt>Import</dt><dd>A pasted list, or a public deck on Moxfield, Archidekt, TappedOut or MTGGoldfish.</dd></div>
+          <div><dt>Brackets</dt><dd>A Commander deck's bracket is worked out from its cards.</dd></div>
+          <div><dt>Legality</dt><dd>A deck is checked against its format as it is built.</dd></div>
+        </dl>
+      </div>
+      <div class="tiles two">
+        <figure class="tile">
+          <button type="button" class="shot ui-shot" data-full="img/shots/search.jpg" data-cap="Card search: the filters."><img src="img/shots/search-thumb.jpg" width="960" height="540" loading="lazy" alt="The filters of the card search."></button>
+          <figcaption><h3>Card search</h3><p>Intuitive filtering options to easily browse your personal collection or discover new cards.</p></figcaption>
+        </figure>
+        <figure class="tile">
+          <button type="button" class="shot ui-shot" data-full="img/shots/collection.jpg" data-cap="Collection: every card, with search."><img src="img/shots/collection-thumb.jpg" width="960" height="540" loading="lazy" alt="All cards, in the collection."></button>
+          <figcaption><h3>Your own collection</h3><p>Add cards by name, from photos or scans, or from the list of all cards. The cards of an imported deck can be added too.</p></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="customization" class="wrap">
+    <h2>Customization</h2>
+    <div class="tiles two">
+      <figure class="tile">
+        <button type="button" class="shot ui-shot" data-full="img/shots/customize-dice.jpg" data-cap="Customize: the dice."><img src="img/shots/customize-dice-thumb.jpg" width="960" height="540" loading="lazy" alt="The Dice page, with a set of purple marble dice."></button>
+        <figcaption><h3>Dice</h3><p>Your life and commander damage dice, D4 to D20 and the counters on cards. Take a ready-made look, or choose any colour for the die and its numbers, in matte, gloss, marble, metal or glass.</p></figcaption>
+      </figure>
+      <figure class="tile">
+        <button type="button" class="shot ui-shot" data-full="img/shots/customize-playmat.jpg" data-cap="Customize: the playmat."><img src="img/shots/customize-playmat-thumb.jpg" width="960" height="540" loading="lazy" alt="The Playmat page, with a picture of a sunken city on the mat."></button>
+        <figcaption><h3>Playmats</h3><p>Any colour, one of the game's pictures, or a picture of your own.</p></figcaption>
+      </figure>
+      <figure class="tile">
+        <button type="button" class="shot ui-shot" data-full="img/shots/customize-deck-box.jpg" data-cap="Customize: the deck box."><img src="img/shots/customize-deck-box-thumb.jpg" width="960" height="540" loading="lazy" alt="The Deck box page, with a blue leather box and gold stitching."></button>
+        <figcaption><h3>Deck boxes</h3><p>Any colour for the leather, and for the trim and stitching. The window shows the deck's commander, a picture of your own, or nothing.</p></figcaption>
+      </figure>
+      <figure class="tile">
+        <button type="button" class="shot ui-shot" data-full="img/shots/customize-sleeves.jpg" data-cap="Customize: the sleeves, with an uploaded picture."><img src="img/shots/customize-sleeves-thumb.jpg" width="960" height="540" loading="lazy" alt="The Sleeves page, with a picture on the sleeves."></button>
+        <figcaption><h3>Sleeves</h3><p>Any colour, or a picture of your own on the back of every card.</p></figcaption>
+      </figure>
+    </div>
+    <div class="split">
+      <button type="button" class="shot ui-shot" data-full="img/shots/room-picker.jpg" data-cap="Room and table: Akane's shrine."><img src="img/shots/room-picker-thumb.jpg" width="960" height="540" loading="lazy" alt="The Room and table page, showing Akane's shrine."></button>
+      <dl class="facts">
+        <div><dt>Room</dt><dd>Picked when you set up a game, with a large view you can look around in.</dd></div>
+        <div><dt>Table</dt><dd>Picked the same way, with a view you can turn. Story rooms have their own.</dd></div>
+        <div><dt>Ready-made</dt><dd>16 looks each for dice and deck boxes, and 16 colours each for playmats and sleeves.</dd></div>
+        <div><dt>Saved</dt><dd>Up to eight designs each of dice, playmats, deck boxes and sleeves.</dd></div>
+        <div><dt>Per deck</dt><dd>Your box and sleeves go on every deck, and any deck can have its own.</dd></div>
+      </dl>
+    </div>
+    <div class="more">
+      <h3>On the table</h3>
+      <div class="tiles three small">
+        <figure class="tile">
+          <button type="button" class="shot" data-full="img/renders/deck-boxes.jpg" data-cap="Deck boxes, with each deck's commander in the window."><img src="img/renders/deck-boxes-thumb.jpg" width="960" height="540" loading="lazy" alt="Deck boxes, with each deck's commander in the window."></button>
+          <figcaption><h3>Deck boxes</h3><p>Each player's box stands beside their mat.</p></figcaption>
+        </figure>
+        <figure class="tile">
+          <button type="button" class="shot" data-full="img/renders/table.jpg" data-cap="A playmat on the table in the tavern."><img src="img/renders/table-thumb.jpg" width="960" height="540" loading="lazy" alt="A playmat on the table in the tavern."></button>
+          <figcaption><h3>Playmat</h3><p>Your cards are laid out on it.</p></figcaption>
+        </figure>
+        <figure class="tile">
+          <button type="button" class="shot" data-full="img/renders/dice.jpg" data-cap="The dice, d4 to d20."><img src="img/renders/dice-thumb.jpg" width="960" height="540" loading="lazy" alt="The dice, d4 to d20."></button>
+          <figcaption><h3>Dice</h3><p>Rolled on the table when a card asks for it.</p></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="formats" class="band">
+    <div class="wrap">
+      <h2>Supported formats</h2>
+      <div class="formats">
+        <div><h3>Commander</h3><ul><li>Commander</li><li>Brawl</li><li>Oathbreaker</li><li>Tiny Leaders</li><li>Duel Commander</li></ul></div>
+        <div><h3>Constructed</h3><ul><li>Standard</li><li>Pioneer</li><li>Modern</li><li>Pauper</li><li>Legacy</li><li>Vintage</li><li>Premodern</li><li>Historic</li><li>Canadian Highlander</li></ul></div>
+        <div><h3>Limited</h3><ul><li>Draft</li><li>Sealed</li><li>Chaos Draft</li><li>Winston Draft</li></ul></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="classics" class="wrap">
+    <h2>Enhanced classics</h2>
+    <div class="split puzzles">
+      <div class="pair">
+        <button type="button" class="shot" data-full="img/shots/puzzle-akane.jpg" data-cap="A puzzle on Akane's shrine."><img src="img/shots/puzzle-akane-thumb.jpg" width="960" height="540" loading="lazy" alt="A puzzle under way on Akane's shrine, seen from above."></button>
+        <button type="button" class="shot" data-full="img/shots/puzzle-thalassa.jpg" data-cap="A puzzle on Thalassa's sunken court."><img src="img/shots/puzzle-thalassa-thumb.jpg" width="960" height="540" loading="lazy" alt="A puzzle under way on Thalassa's sunken court, seen from above."></button>
+        <button type="button" class="shot" data-full="img/shots/puzzle-nyxelle.jpg" data-cap="A puzzle on Nyxelle's night garden."><img src="img/shots/puzzle-nyxelle-thumb.jpg" width="960" height="540" loading="lazy" alt="A puzzle under way on Nyxelle's night garden, seen from above."></button>
+        <button type="button" class="shot" data-full="img/shots/puzzle-malakor.jpg" data-cap="A puzzle on Malakor's court."><img src="img/shots/puzzle-malakor-thumb.jpg" width="960" height="540" loading="lazy" alt="A puzzle under way on Malakor's court, seen from above."></button>
+      </div>
+      <div>
+        <h3>Puzzles</h3>
+        <p>379 of Forge's 383 puzzles: a game already under way, with a goal such as winning this turn. They are played from above, on 15 character maps with moving scenery. Pick one map for them all, or leave each puzzle its own. The puzzle editor saves your own.</p>
+      </div>
+    </div>
+    <ul class="modes">
+      <li><b>Gauntlet</b><span>One deck against a line of AI decks. Quick, Commander, the contests that come with Forge, or a line you choose.</span></li>
+      <li><b>Momir Basic and MoJhoSto</b><span>Forge builds every deck from basic lands, with a Vanguard avatar in the command zone.</span></li>
+      <li><b>Variants</b><span>Vanguard, Planechase, Archenemy and Archenemy Rumble, on top of a game with your own decks.</span></li>
+      <li><b>Teams</b><span>Two teams of the same size. Each team shares its turns and its life, as in Two-Headed Giant.</span></li>
+    </ul>
+  </section>
+
+  <section id="roadmap" class="band">
+    <div class="wrap">
+      <h2>Roadmap</h2>
+      <ol class="road">
+        <li class="next"><b>Online multiplayer</b><span>Play friends anywhere with a join code, no port forwarding</span></li>
+        <li><b>Bounties</b><span>Fetch-quest style goals</span></li>
+        <li><b>Conquest</b><span>Our own custom mode, on a board of hexes. Not playable yet</span></li>
+        <li><b>Linux and Mac</b><span>Builds of the game for Linux and macOS</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="download" class="wrap">
+    <div class="dl">
+      <img src="img/logo.png" width="96" height="95" alt="">
+      <div>
+        <h2>Download</h2>
+        <p class="note">Windows. Coming soon.</p>
+      </div>
+      <!-- TODO: once there is a download, make this a link again: <a class="btn" href="...">Download for Windows</a> -->
+      <span class="btn off" aria-disabled="true">Coming soon</span>
+    </div>
+    <div class="community">
+      <a class="btn ghost icon" href="https://discord.gg/VZrHAt49Jk" rel="noopener"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M20.317 4.3698a19.7913 19.7913 0 00-4.8851-1.5152.0741.0741 0 00-.0785.0371c-.211.3753-.4447.8648-.6083 1.2495-1.8447-.2762-3.68-.2762-5.4868 0-.1636-.3933-.4058-.8742-.6177-1.2495a.077.077 0 00-.0785-.037 19.7363 19.7363 0 00-4.8852 1.515.0699.0699 0 00-.0321.0277C.5334 9.0458-.319 13.5799.0992 18.0578a.0824.0824 0 00.0312.0561c2.0528 1.5076 4.0413 2.4228 5.9929 3.0294a.0777.0777 0 00.0842-.0276c.4616-.6304.8731-1.2952 1.226-1.9942a.076.076 0 00-.0416-.1057c-.6528-.2476-1.2743-.5495-1.8722-.8923a.077.077 0 01-.0076-.1277c.1258-.0943.2517-.1923.3718-.2914a.0743.0743 0 01.0776-.0105c3.9278 1.7933 8.18 1.7933 12.0614 0a.0739.0739 0 01.0785.0095c.1202.099.246.1981.3728.2924a.077.077 0 01-.0066.1276 12.2986 12.2986 0 01-1.873.8914.0766.0766 0 00-.0407.1067c.3604.698.7719 1.3628 1.225 1.9932a.076.076 0 00.0842.0286c1.961-.6067 3.9495-1.5219 6.0023-3.0294a.077.077 0 00.0313-.0552c.5004-5.177-.8382-9.6739-3.5485-13.6604a.061.061 0 00-.0312-.0286zM8.02 15.3312c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9555-2.4189 2.157-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.9555 2.4189-2.1569 2.4189zm7.9748 0c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9554-2.4189 2.1569-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.946 2.4189-2.1568 2.4189Z"/></svg>Discord</a>
+      <a class="btn ghost icon" href="https://github.com/Hexed-Interactive/card-kiln" rel="noopener"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>GitHub</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p class="socials foot"><a class="social" href="https://discord.gg/VZrHAt49Jk" rel="noopener" aria-label="Discord" title="Discord"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M20.317 4.3698a19.7913 19.7913 0 00-4.8851-1.5152.0741.0741 0 00-.0785.0371c-.211.3753-.4447.8648-.6083 1.2495-1.8447-.2762-3.68-.2762-5.4868 0-.1636-.3933-.4058-.8742-.6177-1.2495a.077.077 0 00-.0785-.037 19.7363 19.7363 0 00-4.8852 1.515.0699.0699 0 00-.0321.0277C.5334 9.0458-.319 13.5799.0992 18.0578a.0824.0824 0 00.0312.0561c2.0528 1.5076 4.0413 2.4228 5.9929 3.0294a.0777.0777 0 00.0842-.0276c.4616-.6304.8731-1.2952 1.226-1.9942a.076.076 0 00-.0416-.1057c-.6528-.2476-1.2743-.5495-1.8722-.8923a.077.077 0 01-.0076-.1277c.1258-.0943.2517-.1923.3718-.2914a.0743.0743 0 01.0776-.0105c3.9278 1.7933 8.18 1.7933 12.0614 0a.0739.0739 0 01.0785.0095c.1202.099.246.1981.3728.2924a.077.077 0 01-.0066.1276 12.2986 12.2986 0 01-1.873.8914.0766.0766 0 00-.0407.1067c.3604.698.7719 1.3628 1.225 1.9932a.076.076 0 00.0842.0286c1.961-.6067 3.9495-1.5219 6.0023-3.0294a.077.077 0 00.0313-.0552c.5004-5.177-.8382-9.6739-3.5485-13.6604a.061.061 0 00-.0312-.0286zM8.02 15.3312c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9555-2.4189 2.157-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.9555 2.4189-2.1569 2.4189zm7.9748 0c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9554-2.4189 2.1569-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.946 2.4189-2.1568 2.4189Z"/></svg></a><a class="social" href="https://github.com/Hexed-Interactive/card-kiln" rel="noopener" aria-label="GitHub" title="GitHub"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></a></p>
+    <p>Card Kiln is a free game. It is unofficial Fan Content permitted under the <a href="https://company.wizards.com/en/legal/fancontentpolicy">Fan Content Policy</a>. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC.</p>
+    <details class="notice">
+      <summary>More</summary>
+      <h4>Free software</h4>
+      <p>Card Kiln, and the <a href="https://github.com/Card-Forge/forge">Forge</a> rules engine it runs on, are free software under the GNU GPL version 3. You may use, share and change them under that licence. Card art, music, sounds and fonts have their own owners and terms; see Credits in the game.</p>
+      <h4>No warranty</h4>
+      <p>The game comes as it is, without any warranty. It's still in development, so expect bugs. You use it at your own risk, as far as the law allows.</p>
+      <h4>What it downloads</h4>
+      <p>Card pictures are downloaded when a card is first shown, from Scryfall or the picture sources Forge uses, and kept on your computer. Those sites can see your internet address, as any website can. If you import a deck from a link, that site is contacted too.</p>
+      <h4>Your privacy</h4>
+      <p>There's no account, no ads and no tracking. Your decks and settings stay on your computer.</p>
+    </details>
+  </div>
+</footer>
+
+<dialog id="viewer" aria-label="Screenshot">
+  <img id="viewer-img" src="" alt="">
+  <p><span id="viewer-cap"></span><button type="button" id="viewer-close">Close</button></p>
+</dialog>
+<script src="js/site.js"></script>
+</body>
+</html>
