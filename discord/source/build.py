@@ -25,7 +25,7 @@ COPPER, COPPER_LIT, EDGE = (201, 122, 69), (255, 208, 164), (168, 122, 85)
 
 KB, MB = 1024, 1024 * 1024
 
-spec = importlib.util.spec_from_file_location("make_icons", GAME / "tools/make_icons.py")
+spec = importlib.util.spec_from_file_location("make_icons", HERE / "make_icons.py")
 hud = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(hud)
 
@@ -297,13 +297,14 @@ ROLES = [
     ("contributor", "wrench", (0x8E, 0x6B, 0xD9)),
     ("tester", "find", (0x2F, 0xA3, 0x7C)),
     ("event_host", "crown", (0xD0, 0x9A, 0x2C)),
-    ("white", "sun", (0xC2, 0xA8, 0x5E)),
-    ("blue", "drop", (0x2E, 0x7F, 0xC4)),
-    ("black", "skull", (0x7A, 0x5C, 0x9E)),
-    ("red", "flame", (0xD1, 0x4B, 0x35)),
-    ("green", "tree", (0x3C, 0x95, 0x54)),
-    ("colorless", "diamond", (0x8A, 0x93, 0x9E)),
 ]
+
+# The mana symbols, from the game's symbol font (Mana, by Andrew Gioia): each one's
+# character, and its disc's colour as printed. As the game draws them (symbols.rs).
+MANA = {
+    "white": (0xE600, (247, 242, 191)), "blue": (0xE601, (170, 224, 250)), "black": (0xE602, (203, 194, 191)),
+    "red": (0xE603, (249, 170, 143)), "green": (0xE604, (155, 211, 174)), "colorless": (0xE904, (204, 197, 192)),
+}
 
 
 def disc(side, colour, sign, share=0.62, square=False):
@@ -328,9 +329,26 @@ def disc(side, colour, sign, share=0.62, square=False):
     return im.resize((side, side), Image.LANCZOS)
 
 
+def mana(side, name):
+    """A mana symbol: the printed mark in black on its disc."""
+    code, colour = MANA[name]
+    n = side * 8
+    im = Image.new("RGBA", (n, n), (0, 0, 0, 0))
+    ImageDraw.Draw(im).ellipse((0, 0, n - 1, n - 1), fill=(*colour, 255))
+    f = ImageFont.truetype(str(GAME / "assets/fonts/Mana.ttf"), n)
+    left, top, right, bottom = f.getbbox(chr(code))
+    share = (0.78 if name == "white" else 0.7) * n / max(right - left, bottom - top)
+    f = ImageFont.truetype(str(GAME / "assets/fonts/Mana.ttf"), int(n * share))
+    left, top, right, bottom = f.getbbox(chr(code))
+    ImageDraw.Draw(im).text(((n - left - right) / 2, (n - top - bottom) / 2), chr(code), font=f, fill=(13, 13, 13, 255))
+    return im.resize((side, side), Image.LANCZOS)
+
+
 def roles():
     for name, sign, colour in ROLES:
         save(disc(64, colour, sign), f"roles/{name}.png", (64, 64), 256 * KB)
+    for name in MANA:
+        save(mana(64, name), f"roles/{name}.png", (64, 64), 256 * KB)
 
 
 # --- Emoji ----------------------------------------------------------------------------
@@ -412,8 +430,8 @@ def emoji():
         save(framed(face(name, 512)).resize(size, Image.LANCZOS), f"emoji/{name}.png", size, 256 * KB)
     for name in PROPS:
         save(prop(name, 128), f"emoji/{name}.png", size, 256 * KB)
-    for name, sign, colour in ROLES[5:]:
-        save(disc(128, colour, sign), f"emoji/color_{name}.png", size, 256 * KB)
+    for name in MANA:
+        save(mana(128, name), f"emoji/color_{name}.png", size, 256 * KB)
     for name, sign, colour in SIGNS:
         save(disc(128, colour, sign, 0.6, True), f"emoji/{name}.png", size, 256 * KB)
     spinning("coin")

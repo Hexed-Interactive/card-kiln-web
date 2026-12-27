@@ -28,4 +28,4 @@ Discord moves its settings around now and then, so a page may have another name.
 
     python source/build.py PATH_TO_FRONTEND
 
-To change a title, a colour or which picture is used, edit the lists in it (`CHANNELS`, `EVENTS`, `ROLES`, `FACES`, `STICKERS`). `source/render_props.py` made the pictures of the dice, coin and other props in Blender.
+To change a title, a colour or which picture is used, edit the lists in it (`CHANNELS`, `EVENTS`, `ROLES`, `MANA`, `FACES`, `STICKERS`). `source/render_props.py` made the pictures of the dice, coin and other props in Blender.

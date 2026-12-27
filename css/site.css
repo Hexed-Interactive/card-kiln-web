@@ -66,6 +66,13 @@ section.band{background:rgba(20,16,13,.82);border-top:1px solid var(--line);bord
 .shot:hover img{transform:scale(1.03);filter:brightness(1.1)}
 button:focus-visible,a:focus-visible{outline:2px solid var(--ring);outline-offset:2px}
 
+/* The trailer: a picture until it is played */
+#trailer{padding-bottom:0}
+.video{position:relative;max-width:1000px;margin:0 auto;aspect-ratio:16/9;cursor:pointer}
+.video img,.video iframe{display:block;width:100%;height:100%;border:0}
+.video .play{position:absolute;inset:0;margin:auto;width:84px;height:84px;display:flex;align-items:center;justify-content:center;border-radius:50%;color:#fff;background:linear-gradient(var(--btn-hi),var(--btn));border:1px solid var(--edge-hi);box-shadow:0 6px 30px rgba(0,0,0,.6);transition:transform .2s}
+.video:hover .play{transform:scale(1.08)}
+
 /* A picture beside its words */
 .split{display:grid;grid-template-columns:1.25fr 1fr;gap:44px;align-items:center}
 .split.fill{align-items:stretch}
@@ -197,6 +204,8 @@ dialog button:hover{border-color:var(--edge-lit)}
   .mosaic .big{grid-row:auto;grid-column:auto}
   .mosaic .big span{font-size:1.1rem;padding:26px 14px 10px}
   .facts > div{grid-template-columns:5.8rem 1fr;gap:10px}
+  .video .play{width:60px;height:60px}
+  .video .play svg{width:26px;height:26px}
   .pair{grid-template-columns:1fr}
   .road,.modes{grid-template-columns:1fr}
 }
